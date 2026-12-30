@@ -6,3 +6,8 @@
 {"ticket": "Se ha caído internet en todo el centro.", "categoria": "red", "prioridad": "alta"}
 {"ticket": "Me gustaría un segundo monitor.", "categoria": "hardware", "prioridad": "baja"}
 {"ticket": "La app de exámenes no abre y la clase está esperando.", "categoria": "software", "prioridad": "alta"}
+{"ticket": "URGENTE!!! Quiero cambiar mi fondo de pantalla.", "categoria": "software", "prioridad": "baja"}
+{"ticket": "El proyector del aula no enciende y tengo clase ahora mismo.", "categoria": "hardware", "prioridad": "alta"}
+{"ticket": "Mi impresora saca las hojas en blanco.", "categoria": "impresion", "prioridad": "media"}
+{"ticket": "Ningún profesor puede iniciar sesión en la plataforma.", "categoria": "cuentas", "prioridad": "alta"}
+{"ticket": "No me carga ninguna página en mi portátil.", "categoria": "red", "prioridad": "media"}
