@@ -1,0 +1,8 @@
+{"ticket": "El portátil del aula no conecta a la wifi.", "categoria": "red", "prioridad": "media"}
+{"ticket": "Nadie de la planta 2 puede imprimir.", "categoria": "impresion", "prioridad": "alta"}
+{"ticket": "¿Podéis instalarme un editor de PDF cuando podáis?", "categoria": "software", "prioridad": "baja"}
+{"ticket": "He olvidado la contraseña del correo.", "categoria": "cuentas", "prioridad": "media"}
+{"ticket": "La pantalla de mi equipo parpadea.", "categoria": "hardware", "prioridad": "media"}
+{"ticket": "Se ha caído internet en todo el centro.", "categoria": "red", "prioridad": "alta"}
+{"ticket": "Me gustaría un segundo monitor.", "categoria": "hardware", "prioridad": "baja"}
+{"ticket": "La app de exámenes no abre y la clase está esperando.", "categoria": "software", "prioridad": "alta"}
