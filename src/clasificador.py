@@ -9,6 +9,7 @@ load_dotenv()
 client = OpenAI(
     base_url="https://api.groq.com/openai/v1",
     api_key=os.environ["GROQ_API_KEY"],
+    max_retries=5
 )
 
 class Clasificacion(BaseModel):
@@ -18,10 +19,20 @@ class Clasificacion(BaseModel):
     motivo: str
 
 PROMPT = """Clasifica tickets de soporte IT.
+
+Categoría:
+- red: conectividad (wifi, cable, internet, acceso a la red o a páginas).
+- impresion: impresoras, escaneado y colas de impresión.
+- software: instalación, funcionamiento o configuración de programas.
+- hardware: equipos y periféricos físicos, salvo impresoras.
+- cuentas: contraseñas, inicio de sesión, bloqueos y permisos.
+
 Prioridad:
 - alta: afecta a varias personas, o el ticket dice que hay una clase o servicio parado.
 - media: un problema que afecta a una sola persona o equipo.
 - baja: petición o mejora, sin que nada falle.
+
+No supongas datos que no estén en el ticket. Mencionar un lugar (aula, planta) no significa que afecte a varias personas.
 En el motivo, explica en una frase qué criterio aplicas. No repitas el ticket."""
 
 def clasificar(ticket: str) -> Clasificacion:
